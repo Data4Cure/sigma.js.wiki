@@ -1,4 +1,4 @@
-Webgl curvedArrow in curved-webgl-edges needs 'edgesUsed' and 'graph' parameters passed to render. This is implemented in zoom-independent.
+Webgl curvedArrow is in zoom-independent (instead of curved-webgl-edges) because it needs 'edgesUsed', 'graph' and 'options' parameters passed to render. This is implemented in zoom-independent.
 
 
 
