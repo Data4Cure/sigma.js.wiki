@@ -1,0 +1,1 @@
+zoom-independent: rectangle, triangle shapes
