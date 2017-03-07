@@ -1,1 +1,1 @@
-zoom-independent: rectangle, triangle shapes
+zoom-independent: rectangle, triangle shapes, shapeSizeAdjustment for arrows
