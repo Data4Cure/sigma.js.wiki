@@ -1,5 +1,11 @@
-For all branches I'm doing the following merges:
+For all branches with the exception of:
+```
+master -> curved-webgl-edges -> zoom-independent
+```
+I'm doing the following merges:
+```
 master -> some-branch -> d4c
+```
 Then d4c is used to compile the final version of the library.
 
 Webgl curvedArrow is in zoom-independent (instead of curved-webgl-edges) because it needs 'edgesUsed', 'graph' and 'options' parameters passed to render. This is implemented in zoom-independent.
