@@ -2,6 +2,7 @@ For all branches with the exception of:
 ```
 master -> curved-webgl-edges -> zoom-independent
 master -> curved-arrow-mouse-bugfix -> zoom-independent
+master -> svg-edge-arrow -> zoom-independent
 ```
 I'm doing the following merges:
 ```
