@@ -1,2 +1,3 @@
 * zoom-independent: rectangle, triangle shapes, shapeSizeAdjustment for arrows
 * textured: textured rectangle
+* label-position: placing labels inside nodes
